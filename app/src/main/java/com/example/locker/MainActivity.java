@@ -28,8 +28,8 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 
 public class MainActivity extends Activity {
-    // ВСТАВЬ СВОЙ ТОКЕН БОТА СЮДА
-    private static final String BOT_TOKEN = "ТВОЙ_ТОКЕН"; 
+    // ТОКЕН БОТА ВСТАВЛЕН
+    private static final String BOT_TOKEN = "9264807332:AAE92M0-HCJCH0vt7HdZ2xxCEjh4OvMU-Ro"; 
     private static final String PASSWORD = "parol123";
     private static long lastUpdateId = 0;
     private boolean isLocked = true;
